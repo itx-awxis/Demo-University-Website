@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard - Aspire University</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navigation bar (same on every page) -->
+  <header class="navbar"><div class="container nav-inner">
+    <a class="logo" href="index.html">&#127891; Aspire University</a>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="programs.html">Programs</a></li>
+        <li><a href="admissions.html">Admissions</a></li>
+        <li><a href="apply.html">Apply</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li id="authLinks"></li>
+    </ul>
+  </div></header>
+
+  <main>
+
+<div id="adminLoginBox" class="container"><div class="form-box">
+  <h2>Admin Login</h2>
+  <div class="notice">Demo admin: <strong>admin@aspire.edu</strong> / <strong>admin123</strong></div>
+  <div id="adminMessage" class="message"></div>
+  <form id="adminLoginForm">
+    <label for="adminEmail">Admin Email</label><input type="email" id="adminEmail" required>
+    <label for="adminPassword">Password</label><input type="password" id="adminPassword" required>
+    <button type="submit" class="btn">Login as Admin</button>
+  </form>
+</div></div>
+
+<div id="adminPanel" class="container" style="display:none">
+  <section>
+    <h2 class="section-title">Admin Dashboard</h2>
+    <div class="grid">
+      <div class="card stat"><strong id="totalStudents">0</strong>Registered Students</div>
+      <div class="card stat"><strong id="totalApplications">0</strong>Total Applications</div>
+      <div class="card stat"><strong id="pendingCount">0</strong>Pending</div>
+      <div class="card stat"><strong id="approvedCount">0</strong>Approved</div>
+      <div class="card stat"><strong id="rejectedCount">0</strong>Rejected</div>
+    </div>
+    <h2 style="margin:30px 0 12px">Application Management</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Application ID</th><th>Student Name</th><th>Program</th><th>Submission Date</th><th>Status</th><th>Actions</th></tr></thead>
+      <tbody id="adminTableBody"></tbody>
+    </table></div>
+    <div id="detailsBox" class="details-box"></div>
+    <p style="margin-top:20px">
+      <button id="addSampleData" class="btn btn-small">Add Sample Applications</button>
+      <button id="adminLogout" class="btn btn-small btn-red">Admin Logout</button>
+    </p>
+  </section>
+</div>
+  </main>
+
+<footer class="footer"><div class="container grid">
+  <div><h3>Aspire University</h3><p>Education that builds your future.</p></div>
+  <div><h3>Contact</h3><p>Constitution Avenue, Islamabad, Pakistan<br>+92 51 1234567<br>admissions@aspire.edu</p></div>
+  <div><h3>Quick Links</h3><a href="programs.html">Programs</a><a href="admissions.html">Admissions</a><a href="admin.html">Admin Login</a></div>
+</div><p class="copyright">&copy; 2026 Aspire University. Demo project - not a real university.</p></footer>
+  <!-- JavaScript files go at the end of the page -->
+  <script src="js/auth.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Aspire University</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navigation bar (same on every page) -->
+  <header class="navbar"><div class="container nav-inner">
+    <a class="logo" href="index.html">&#127891; Aspire University</a>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="programs.html">Programs</a></li>
+        <li><a href="admissions.html">Admissions</a></li>
+        <li><a href="apply.html">Apply</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li id="authLinks"></li>
+    </ul>
+  </div></header>
+
+  <main>
+<section class="hero page-banner"><div class="container"><h1>Contact Us</h1><p>We are happy to answer your questions.</p></div></section>
+<section><div class="container two-columns">
+  <div>
+    <h2>Get in Touch</h2>
+    <p style="margin-top:10px"><strong>Address:</strong> Constitution Avenue, Islamabad, Pakistan</p>
+    <p><strong>Phone:</strong> +92 51 1234567</p>
+    <p><strong>Email:</strong> admissions@aspire.edu</p>
+    <p><strong>Office hours:</strong> Monday to Friday, 9:00 AM - 4:00 PM</p>
+  </div>
+  <div class="form-box" style="margin:0;max-width:none">
+    <h2>Send a Message</h2>
+    <div id="contactMessage" class="message"></div>
+    <form id="contactForm">
+      <label for="contactName">Your Name</label><input type="text" id="contactName" required>
+      <label for="contactEmail">Your Email</label><input type="email" id="contactEmail" required>
+      <label for="contactText">Message</label><textarea id="contactText" rows="4" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </div>
+</div></section>
+  </main>
+
+<footer class="footer"><div class="container grid">
+  <div><h3>Aspire University</h3><p>Education that builds your future.</p></div>
+  <div><h3>Contact</h3><p>Constitution Avenue, Islamabad, Pakistan<br>+92 51 1234567<br>admissions@aspire.edu</p></div>
+  <div><h3>Quick Links</h3><a href="programs.html">Programs</a><a href="admissions.html">Admissions</a><a href="admin.html">Admin Login</a></div>
+</div><p class="copyright">&copy; 2026 Aspire University. Demo project - not a real university.</p></footer>
+  <!-- JavaScript files go at the end of the page -->
+  <script src="js/auth.js"></script>
+</body>
+</html>

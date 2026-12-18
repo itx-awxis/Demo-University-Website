@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard - Aspire University</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navigation bar (same on every page) -->
+  <header class="navbar"><div class="container nav-inner">
+    <a class="logo" href="index.html">&#127891; Aspire University</a>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="programs.html">Programs</a></li>
+        <li><a href="admissions.html">Admissions</a></li>
+        <li><a href="apply.html">Apply</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li id="authLinks"></li>
+    </ul>
+  </div></header>
+
+  <main>
+
+<div class="dashboard">
+  <aside class="sidebar">
+    <h3 id="sidebarName">Student</h3>
+    <a href="#" data-section="secHome" class="active">Dashboard</a>
+    <a href="#" data-section="secProfile">My Profile</a>
+    <a href="apply.html">Apply for Admission</a>
+    <a href="#" data-section="secApplications">My Applications</a>
+    <a href="#" data-section="secStatus">Application Status</a>
+    <a href="#" id="dashLogout">Logout</a>
+  </aside>
+  <div class="dash-content">
+    <div id="secHome" class="dash-section show">
+      <h2>Welcome, <span id="welcomeName"></span></h2>
+      <div class="grid">
+        <div class="card"><h3>Student Name</h3><p id="cardName"></p></div>
+        <div class="card"><h3>Student Email</h3><p id="cardEmail"></p></div>
+        <div class="card"><h3>Application ID</h3><p id="cardAppId"></p></div>
+        <div class="card"><h3>Selected Program</h3><p id="cardProgram"></p></div>
+        <div class="card"><h3>Submission Date</h3><p id="cardDate"></p></div>
+        <div class="card"><h3>Application Status</h3><p id="cardStatus"></p></div>
+      </div>
+    </div>
+    <div id="secProfile" class="dash-section">
+      <h2>My Profile</h2>
+      <div class="table-wrap"><table>
+        <tr><th>Name</th><td id="profileName"></td></tr>
+        <tr><th>Email</th><td id="profileEmail"></td></tr>
+        <tr><th>Mobile</th><td id="profileMobile"></td></tr>
+      </table></div>
+    </div>
+    <div id="secApplications" class="dash-section">
+      <h2>My Applications</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Application ID</th><th>Program</th><th>Date</th><th>Status</th></tr></thead>
+        <tbody id="applicationsBody"></tbody>
+      </table></div>
+    </div>
+    <div id="secStatus" class="dash-section">
+      <h2>Application Status</h2>
+      <div id="statusList"></div>
+    </div>
+  </div>
+</div>
+  </main>
+
+  <!-- JavaScript files go at the end of the page -->
+  <script src="js/auth.js"></script>
+<script src="js/student.js"></script>
+</body>
+</html>
